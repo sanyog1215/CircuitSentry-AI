@@ -1,0 +1,200 @@
+{
+  "seed": 42,
+  "val_normal_fraction": 0.15,
+  "dev_normal_per_cat": 20,
+  "dev_anomaly_per_cat": 20,
+  "source_manifest": "data/manifests/visa_pcb_manifest.csv",
+  "source_manifest_sha256": "f4be6822aebae435d9ca2b63a5b62ace55e79b52bebdd7532d87fb0ae40f6d8d",
+  "official_split_file": "data/splits/pcb_1cls.csv",
+  "official_split_sha256": "8e5bc230f7108577d57a7c4aa8ab34e6684232a3c5a05eaf3e4739fb6dca6016",
+  "totals": {
+    "train_core": 3071,
+    "val_normal": 543,
+    "dev_validation": 160,
+    "final_test": 641,
+    "excluded_near_duplicates": 1,
+    "grand_total": 4416
+  },
+  "partition_counts_by_category": {
+    "pcb1": {
+      "train_core_normal": 768,
+      "val_normal_normal": 136,
+      "dev_validation_normal": 20,
+      "dev_validation_anomaly": 20,
+      "final_test_normal": 79,
+      "final_test_anomaly": 80,
+      "excluded_near_duplicate": 1
+    },
+    "pcb2": {
+      "train_core_normal": 766,
+      "val_normal_normal": 135,
+      "dev_validation_normal": 20,
+      "dev_validation_anomaly": 20,
+      "final_test_normal": 80,
+      "final_test_anomaly": 80,
+      "excluded_near_duplicate": 0
+    },
+    "pcb3": {
+      "train_core_normal": 769,
+      "val_normal_normal": 136,
+      "dev_validation_normal": 20,
+      "dev_validation_anomaly": 20,
+      "final_test_normal": 81,
+      "final_test_anomaly": 80,
+      "excluded_near_duplicate": 0
+    },
+    "pcb4": {
+      "train_core_normal": 768,
+      "val_normal_normal": 136,
+      "dev_validation_normal": 20,
+      "dev_validation_anomaly": 20,
+      "final_test_normal": 81,
+      "final_test_anomaly": 80,
+      "excluded_near_duplicate": 0
+    }
+  },
+  "defect_class_representation": {
+    "pcb1": {
+      "total_anomaly_defect_tokens": {
+        "bent": 15,
+        "melt": 54,
+        "missing": 20,
+        "scratch": 21
+      },
+      "dev_validation_defect_tokens": {
+        "bent": 3,
+        "melt": 13,
+        "missing": 4,
+        "scratch": 4
+      },
+      "final_test_defect_tokens": {
+        "bent": 12,
+        "melt": 41,
+        "missing": 16,
+        "scratch": 17
+      },
+      "dev_multilabel_count": 3,
+      "final_multilabel_count": 6
+    },
+    "pcb2": {
+      "total_anomaly_defect_tokens": {
+        "bent": 15,
+        "melt": 55,
+        "missing": 19,
+        "scratch": 20
+      },
+      "dev_validation_defect_tokens": {
+        "bent": 3,
+        "melt": 10,
+        "missing": 4,
+        "scratch": 4
+      },
+      "final_test_defect_tokens": {
+        "bent": 12,
+        "melt": 45,
+        "missing": 15,
+        "scratch": 16
+      },
+      "dev_multilabel_count": 1,
+      "final_multilabel_count": 8
+    },
+    "pcb3": {
+      "total_anomaly_defect_tokens": {
+        "bent": 20,
+        "melt": 43,
+        "missing": 20,
+        "scratch": 25
+      },
+      "dev_validation_defect_tokens": {
+        "bent": 4,
+        "melt": 11,
+        "missing": 4,
+        "scratch": 5
+      },
+      "final_test_defect_tokens": {
+        "bent": 16,
+        "melt": 32,
+        "missing": 16,
+        "scratch": 20
+      },
+      "dev_multilabel_count": 3,
+      "final_multilabel_count": 4
+    },
+    "pcb4": {
+      "total_anomaly_defect_tokens": {
+        "burnt": 8,
+        "damage": 21,
+        "dirt": 42,
+        "extra": 30,
+        "missing": 33,
+        "scratch": 17,
+        "wrong place": 13
+      },
+      "dev_validation_defect_tokens": {
+        "burnt": 2,
+        "damage": 4,
+        "dirt": 8,
+        "extra": 6,
+        "missing": 6,
+        "scratch": 3,
+        "wrong place": 3
+      },
+      "final_test_defect_tokens": {
+        "burnt": 6,
+        "damage": 17,
+        "dirt": 34,
+        "extra": 24,
+        "missing": 27,
+        "scratch": 14,
+        "wrong place": 10
+      },
+      "dev_multilabel_count": 11,
+      "final_multilabel_count": 45
+    }
+  },
+  "near_duplicate_groups": {
+    "ND-PCB1-CROSS-01": {
+      "category": "pcb1",
+      "scope": "cross_split_train_test",
+      "members": [
+        "data/raw/visa/extracted/pcb1/Data/Images/Normal/0188.JPG",
+        "data/raw/visa/extracted/pcb1/Data/Images/Normal/0187.JPG"
+      ],
+      "exclude_from_clean_final_test": [
+        "data/raw/visa/extracted/pcb1/Data/Images/Normal/0187.JPG"
+      ],
+      "evidence": "Full-res RGB SSIM=0.8565, PSNR=29.47 dB, MAD=6.61 (128x128 SSIM=0.9849)."
+    },
+    "ND-PCB1-TRAIN-01": {
+      "category": "pcb1",
+      "scope": "within_train",
+      "members": [
+        "data/raw/visa/extracted/pcb1/Data/Images/Normal/0042.JPG",
+        "data/raw/visa/extracted/pcb1/Data/Images/Normal/0043.JPG"
+      ],
+      "exclude_from_clean_final_test": [],
+      "evidence": "Full-res RGB SSIM=0.7747, PSNR=27.37 dB, MAD=7.82 (128x128 SSIM=0.9813)."
+    },
+    "ND-PCB2-TRAIN-01": {
+      "category": "pcb2",
+      "scope": "within_train",
+      "members": [
+        "data/raw/visa/extracted/pcb2/Data/Images/Normal/0442.JPG",
+        "data/raw/visa/extracted/pcb2/Data/Images/Normal/0443.JPG"
+      ],
+      "exclude_from_clean_final_test": [],
+      "evidence": "Full-res RGB SSIM=0.7251, PSNR=27.05 dB, MAD=7.76."
+    },
+    "ND-PCB4-TRAIN-01": {
+      "category": "pcb4",
+      "scope": "within_train",
+      "members": [
+        "data/raw/visa/extracted/pcb4/Data/Images/Normal/0765.JPG",
+        "data/raw/visa/extracted/pcb4/Data/Images/Normal/0766.JPG",
+        "data/raw/visa/extracted/pcb4/Data/Images/Normal/0767.JPG"
+      ],
+      "exclude_from_clean_final_test": [],
+      "evidence": "Full-res RGB SSIM=0.7881-0.8209, PSNR=28.07-29.75 dB, MAD=6.07-7.82."
+    }
+  }
+}

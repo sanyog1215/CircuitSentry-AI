@@ -1,0 +1,318 @@
+[
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_1pct",
+    "train_feat_sec": 16.879,
+    "fit_sec": 44.124,
+    "state_mb": 20.52,
+    "peak_alloc_mb": 1414.96,
+    "peak_res_mb": 2368.0,
+    "meta": {
+      "raw_vectors": 1400832,
+      "bank_vectors": 14008,
+      "embedding_dim": 384,
+      "bank_memory_mb": 20.52,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_5pct",
+    "train_feat_sec": 16.879,
+    "fit_sec": 283.379,
+    "state_mb": 102.601,
+    "peak_alloc_mb": 2831.23,
+    "peak_res_mb": 4560.0,
+    "meta": {
+      "raw_vectors": 1400832,
+      "bank_vectors": 70042,
+      "embedding_dim": 384,
+      "bank_memory_mb": 102.601,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb1",
+    "model_key": "padim_128d",
+    "train_feat_sec": 16.879,
+    "fit_sec": 1.521,
+    "state_mb": 229.781,
+    "peak_alloc_mb": 1709.4,
+    "peak_res_mb": 4564.0,
+    "meta": {
+      "num_train_images": 768,
+      "num_positions": 1824,
+      "selected_dim": 128,
+      "reg_lambda": 0.001,
+      "cov_dtype": "float64",
+      "initial_cholesky_failures": 0,
+      "final_cholesky_failures": 0,
+      "jitter_events": 0,
+      "max_added_jitter": 0.0,
+      "cov_diag_min": 0.0,
+      "cov_diag_median": 0.001312,
+      "cov_diag_max": 0.238761,
+      "full_dim": 384,
+      "grid_hw": [
+        38,
+        48
+      ],
+      "seed": 42,
+      "state_memory_mb": 229.781
+    }
+  },
+  {
+    "category": "pcb1",
+    "model_key": "classical_ct_hog_if",
+    "train_feat_sec": 41.456,
+    "fit_sec": 3.3501,
+    "state_mb": null,
+    "peak_alloc_mb": 0.0,
+    "peak_res_mb": 0.0,
+    "meta": {
+      "pca_enabled": true,
+      "input_dim": 3288,
+      "retained_dim": 420,
+      "explained_variance_ratio_sum": 0.950301
+    }
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_1pct",
+    "train_feat_sec": 16.582,
+    "fit_sec": 51.395,
+    "state_mb": 20.467,
+    "peak_alloc_mb": 1742.97,
+    "peak_res_mb": 2580.0,
+    "meta": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 13972,
+      "embedding_dim": 384,
+      "bank_memory_mb": 20.467,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_5pct",
+    "train_feat_sec": 16.582,
+    "fit_sec": 285.982,
+    "state_mb": 102.333,
+    "peak_alloc_mb": 3159.04,
+    "peak_res_mb": 4764.0,
+    "meta": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 69859,
+      "embedding_dim": 384,
+      "bank_memory_mb": 102.333,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb2",
+    "model_key": "padim_128d",
+    "train_feat_sec": 16.582,
+    "fit_sec": 1.179,
+    "state_mb": 229.781,
+    "peak_alloc_mb": 2041.89,
+    "peak_res_mb": 4764.0,
+    "meta": {
+      "num_train_images": 766,
+      "num_positions": 1824,
+      "selected_dim": 128,
+      "reg_lambda": 0.001,
+      "cov_dtype": "float64",
+      "initial_cholesky_failures": 0,
+      "final_cholesky_failures": 0,
+      "jitter_events": 0,
+      "max_added_jitter": 0.0,
+      "cov_diag_min": 0.0,
+      "cov_diag_median": 0.00117,
+      "cov_diag_max": 0.173676,
+      "full_dim": 384,
+      "grid_hw": [
+        38,
+        48
+      ],
+      "seed": 42,
+      "state_memory_mb": 229.781
+    }
+  },
+  {
+    "category": "pcb2",
+    "model_key": "classical_ct_hog_if",
+    "train_feat_sec": 43.032,
+    "fit_sec": 3.5817,
+    "state_mb": null,
+    "peak_alloc_mb": 0.0,
+    "peak_res_mb": 0.0,
+    "meta": {
+      "pca_enabled": true,
+      "input_dim": 3288,
+      "retained_dim": 439,
+      "explained_variance_ratio_sum": 0.950113
+    }
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_1pct",
+    "train_feat_sec": 16.434,
+    "fit_sec": 34.188,
+    "state_mb": 16.222,
+    "peak_alloc_mb": 1516.09,
+    "peak_res_mb": 2200.0,
+    "meta": {
+      "raw_vectors": 1107360,
+      "bank_vectors": 11074,
+      "embedding_dim": 384,
+      "bank_memory_mb": 16.222,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_5pct",
+    "train_feat_sec": 16.434,
+    "fit_sec": 195.109,
+    "state_mb": 81.105,
+    "peak_alloc_mb": 2585.22,
+    "peak_res_mb": 3932.0,
+    "meta": {
+      "raw_vectors": 1107360,
+      "bank_vectors": 55368,
+      "embedding_dim": 384,
+      "bank_memory_mb": 81.105,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb3",
+    "model_key": "padim_128d",
+    "train_feat_sec": 16.434,
+    "fit_sec": 0.955,
+    "state_mb": 181.406,
+    "peak_alloc_mb": 1972.03,
+    "peak_res_mb": 3932.0,
+    "meta": {
+      "num_train_images": 769,
+      "num_positions": 1440,
+      "selected_dim": 128,
+      "reg_lambda": 0.001,
+      "cov_dtype": "float64",
+      "initial_cholesky_failures": 0,
+      "final_cholesky_failures": 0,
+      "jitter_events": 0,
+      "max_added_jitter": 0.0,
+      "cov_diag_min": 0.0,
+      "cov_diag_median": 0.000788,
+      "cov_diag_max": 0.115953,
+      "full_dim": 384,
+      "grid_hw": [
+        30,
+        48
+      ],
+      "seed": 42,
+      "state_memory_mb": 181.406
+    }
+  },
+  {
+    "category": "pcb3",
+    "model_key": "classical_ct_hog_if",
+    "train_feat_sec": 37.548,
+    "fit_sec": 3.9829,
+    "state_mb": null,
+    "peak_alloc_mb": 0.0,
+    "peak_res_mb": 0.0,
+    "meta": {
+      "pca_enabled": true,
+      "input_dim": 2496,
+      "retained_dim": 384,
+      "explained_variance_ratio_sum": 0.950089
+    }
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_1pct",
+    "train_feat_sec": 16.651,
+    "fit_sec": 74.518,
+    "state_mb": 21.601,
+    "peak_alloc_mb": 1765.05,
+    "peak_res_mb": 2636.0,
+    "meta": {
+      "raw_vectors": 1474560,
+      "bank_vectors": 14746,
+      "embedding_dim": 384,
+      "bank_memory_mb": 21.601,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_5pct",
+    "train_feat_sec": 16.651,
+    "fit_sec": 515.932,
+    "state_mb": 108.0,
+    "peak_alloc_mb": 3242.91,
+    "peak_res_mb": 4940.0,
+    "meta": {
+      "raw_vectors": 1474560,
+      "bank_vectors": 73728,
+      "embedding_dim": 384,
+      "bank_memory_mb": 108.0,
+      "projection_used": true,
+      "projection_dim": 128
+    }
+  },
+  {
+    "category": "pcb4",
+    "model_key": "padim_128d",
+    "train_feat_sec": 16.651,
+    "fit_sec": 1.304,
+    "state_mb": 241.875,
+    "peak_alloc_mb": 1993.29,
+    "peak_res_mb": 4942.0,
+    "meta": {
+      "num_train_images": 768,
+      "num_positions": 1920,
+      "selected_dim": 128,
+      "reg_lambda": 0.001,
+      "cov_dtype": "float64",
+      "initial_cholesky_failures": 0,
+      "final_cholesky_failures": 0,
+      "jitter_events": 0,
+      "max_added_jitter": 0.0,
+      "cov_diag_min": 0.0,
+      "cov_diag_median": 0.001284,
+      "cov_diag_max": 0.181619,
+      "full_dim": 384,
+      "grid_hw": [
+        40,
+        48
+      ],
+      "seed": 42,
+      "state_memory_mb": 241.875
+    }
+  },
+  {
+    "category": "pcb4",
+    "model_key": "classical_ct_hog_if",
+    "train_feat_sec": 44.845,
+    "fit_sec": 4.056,
+    "state_mb": null,
+    "peak_alloc_mb": 0.0,
+    "peak_res_mb": 0.0,
+    "meta": {
+      "pca_enabled": true,
+      "input_dim": 3288,
+      "retained_dim": 422,
+      "explained_variance_ratio_sum": 0.950028
+    }
+  }
+]

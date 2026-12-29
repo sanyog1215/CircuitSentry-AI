@@ -1,0 +1,202 @@
+{
+  "bundle_rel_dir": "artifacts/model_release/circuitsentry_v1",
+  "manifest_sha256": "c3168bc1a4583886821de335527939a81ccf5d315860ed65e9e08da6468f767e",
+  "sha256sums_count": 16,
+  "bundle_total_mb": 123.896,
+  "gpu_allocated_all_4_banks_mb": 89.85,
+  "gpu_peak_allocated_infer_mb": 257.52,
+  "gpu_peak_reserved_infer_mb": 396.0,
+  "overall_mean_latency_ms": 14.679,
+  "category_builds": [
+    {
+      "category": "pcb1",
+      "model_name": "circuitsentry_patchcore_1pct",
+      "model_version": "1.0.0",
+      "source_train_partition": "train_core",
+      "n_train_images": 768,
+      "raw_vectors": 1400832,
+      "bank_vectors": 14008,
+      "embedding_dim": 384,
+      "bank_dtype": "float32",
+      "bank_memory_mb": 20.52,
+      "coreset_ratio": 0.01,
+      "projection_enabled": true,
+      "projection_type": "SparseRandomProjection",
+      "projection_dim": 128,
+      "random_seed": 42,
+      "expected_source_hw": [
+        1070,
+        1404
+      ],
+      "resized_hw": [
+        293,
+        384
+      ],
+      "padded_hw": [
+        304,
+        384
+      ],
+      "feature_grid_hw": [
+        38,
+        48
+      ],
+      "memory_bank_sha256": "33c792d2c3b4e6e2aca4f5a82da51839e8e39d7737143e6f99b032f7369572fd",
+      "calibration_sha256": "6cb4e8de3305cb169381049955033ffff107b788cb92e38d9edd48ed8b5fed68",
+      "rebuild_fit_sec": 32.995,
+      "rebuild_train_feat_sec": 12.117,
+      "dev_parity_max_abs_diff": 0.0
+    },
+    {
+      "category": "pcb2",
+      "model_name": "circuitsentry_patchcore_1pct",
+      "model_version": "1.0.0",
+      "source_train_partition": "train_core",
+      "n_train_images": 766,
+      "raw_vectors": 1397184,
+      "bank_vectors": 13972,
+      "embedding_dim": 384,
+      "bank_dtype": "float32",
+      "bank_memory_mb": 20.467,
+      "coreset_ratio": 0.01,
+      "projection_enabled": true,
+      "projection_type": "SparseRandomProjection",
+      "projection_dim": 128,
+      "random_seed": 42,
+      "expected_source_hw": [
+        1070,
+        1404
+      ],
+      "resized_hw": [
+        293,
+        384
+      ],
+      "padded_hw": [
+        304,
+        384
+      ],
+      "feature_grid_hw": [
+        38,
+        48
+      ],
+      "memory_bank_sha256": "ad3f985850d7b37d61201b5fc651ff266a31968c1d015052dee961401192a482",
+      "calibration_sha256": "2a3aae1d52e163423179eaa4c966d49df1abb92da0dca1e8c9252a8c0ae29b47",
+      "rebuild_fit_sec": 32.608,
+      "rebuild_train_feat_sec": 12.256,
+      "dev_parity_max_abs_diff": 0.0
+    },
+    {
+      "category": "pcb3",
+      "model_name": "circuitsentry_patchcore_1pct",
+      "model_version": "1.0.0",
+      "source_train_partition": "train_core",
+      "n_train_images": 769,
+      "raw_vectors": 1107360,
+      "bank_vectors": 11074,
+      "embedding_dim": 384,
+      "bank_dtype": "float32",
+      "bank_memory_mb": 16.222,
+      "coreset_ratio": 0.01,
+      "projection_enabled": true,
+      "projection_type": "SparseRandomProjection",
+      "projection_dim": 128,
+      "random_seed": 42,
+      "expected_source_hw": [
+        960,
+        1562
+      ],
+      "resized_hw": [
+        236,
+        384
+      ],
+      "padded_hw": [
+        240,
+        384
+      ],
+      "feature_grid_hw": [
+        30,
+        48
+      ],
+      "memory_bank_sha256": "79cff7b15d35a99681031b7087de2d4d79b34e6d319dc96c4fa9cec52c2aa95e",
+      "calibration_sha256": "b9f0f28b460b9a6a4a4b2b6ad1e7a1e407c8a9901ea274f696926def657bc01e",
+      "rebuild_fit_sec": 20.929,
+      "rebuild_train_feat_sec": 11.948,
+      "dev_parity_max_abs_diff": 0.0
+    },
+    {
+      "category": "pcb4",
+      "model_name": "circuitsentry_patchcore_1pct",
+      "model_version": "1.0.0",
+      "source_train_partition": "train_core",
+      "n_train_images": 768,
+      "raw_vectors": 1474560,
+      "bank_vectors": 14746,
+      "embedding_dim": 384,
+      "bank_dtype": "float32",
+      "bank_memory_mb": 21.601,
+      "coreset_ratio": 0.01,
+      "projection_enabled": true,
+      "projection_type": "SparseRandomProjection",
+      "projection_dim": 128,
+      "random_seed": 42,
+      "expected_source_hw": [
+        1104,
+        1358
+      ],
+      "resized_hw": [
+        312,
+        384
+      ],
+      "padded_hw": [
+        320,
+        384
+      ],
+      "feature_grid_hw": [
+        40,
+        48
+      ],
+      "memory_bank_sha256": "b7b5ca19aae5a4968184c58ee7b2355ca5ad113433a017322b09da7d1919b149",
+      "calibration_sha256": "8fc508e6abb599508d16b7d4c1e7b9a86b6b02e76d58347550b31cbc81b8ef09",
+      "rebuild_fit_sec": 35.829,
+      "rebuild_train_feat_sec": 11.657,
+      "dev_parity_max_abs_diff": 0.0
+    }
+  ],
+  "engine_dev_parity": [
+    {
+      "category": "pcb1",
+      "n_dev_images": 40,
+      "max_abs_score_diff_vs_phase2b2": 0.000748,
+      "decision_mismatches": 0,
+      "n_flagged_review": 18,
+      "mean_latency_ms": 19.233,
+      "p95_latency_ms": 11.964
+    },
+    {
+      "category": "pcb2",
+      "n_dev_images": 40,
+      "max_abs_score_diff_vs_phase2b2": 0.000405,
+      "decision_mismatches": 0,
+      "n_flagged_review": 20,
+      "mean_latency_ms": 12.235,
+      "p95_latency_ms": 15.72
+    },
+    {
+      "category": "pcb3",
+      "n_dev_images": 40,
+      "max_abs_score_diff_vs_phase2b2": 0.000518,
+      "decision_mismatches": 0,
+      "n_flagged_review": 18,
+      "mean_latency_ms": 11.803,
+      "p95_latency_ms": 14.315
+    },
+    {
+      "category": "pcb4",
+      "n_dev_images": 40,
+      "max_abs_score_diff_vs_phase2b2": 0.000622,
+      "decision_mismatches": 0,
+      "n_flagged_review": 23,
+      "mean_latency_ms": 15.444,
+      "p95_latency_ms": 18.622
+    }
+  ]
+}

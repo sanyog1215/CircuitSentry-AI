@@ -1,0 +1,2 @@
+category,filename,relative_image_path,relative_mask_path,image_label,official_source_split,derived_partition,defect_labels,near_duplicate_group_id
+pcb1,0187.JPG,data/raw/visa/extracted/pcb1/Data/Images/Normal/0187.JPG,,normal,test,excluded_near_duplicate,normal,ND-PCB1-CROSS-01

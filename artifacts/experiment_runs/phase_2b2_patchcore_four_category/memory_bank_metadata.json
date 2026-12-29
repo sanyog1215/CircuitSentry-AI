@@ -1,0 +1,202 @@
+[
+  {
+    "category": "pcb1",
+    "coreset_ratio": 0.01,
+    "memory_estimate": {
+      "total_raw_vectors": 1400832,
+      "raw_memory_mb": 2052.0,
+      "projected_search_mb": 684.0,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 14008,
+      "coreset_memory_mb": 20.52,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1400832,
+      "bank_vectors": 14008,
+      "embedding_dim": 384,
+      "bank_memory_mb": 20.52,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 1414.96,
+    "gpu_peak_reserved_mb": 2368.0,
+    "coreset_sec": 32.632
+  },
+  {
+    "category": "pcb1",
+    "coreset_ratio": 0.05,
+    "memory_estimate": {
+      "total_raw_vectors": 1400832,
+      "raw_memory_mb": 2052.0,
+      "projected_search_mb": 684.0,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 70042,
+      "coreset_memory_mb": 102.601,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1400832,
+      "bank_vectors": 70042,
+      "embedding_dim": 384,
+      "bank_memory_mb": 102.601,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 2809.49,
+    "gpu_peak_reserved_mb": 4418.0,
+    "coreset_sec": 384.986
+  },
+  {
+    "category": "pcb2",
+    "coreset_ratio": 0.01,
+    "memory_estimate": {
+      "total_raw_vectors": 1397184,
+      "raw_memory_mb": 2046.656,
+      "projected_search_mb": 682.219,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 13972,
+      "coreset_memory_mb": 20.467,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 13972,
+      "embedding_dim": 384,
+      "bank_memory_mb": 20.467,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 1405.93,
+    "gpu_peak_reserved_mb": 2392.0,
+    "coreset_sec": 32.668
+  },
+  {
+    "category": "pcb2",
+    "coreset_ratio": 0.05,
+    "memory_estimate": {
+      "total_raw_vectors": 1397184,
+      "raw_memory_mb": 2046.656,
+      "projected_search_mb": 682.219,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 69859,
+      "coreset_memory_mb": 102.333,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 69859,
+      "embedding_dim": 384,
+      "bank_memory_mb": 102.333,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 2801.44,
+    "gpu_peak_reserved_mb": 4412.0,
+    "coreset_sec": 161.784
+  },
+  {
+    "category": "pcb3",
+    "coreset_ratio": 0.01,
+    "memory_estimate": {
+      "total_raw_vectors": 1107360,
+      "raw_memory_mb": 1622.109,
+      "projected_search_mb": 540.703,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 11074,
+      "coreset_memory_mb": 16.222,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1107360,
+      "bank_vectors": 11074,
+      "embedding_dim": 384,
+      "bank_memory_mb": 16.222,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 1178.35,
+    "gpu_peak_reserved_mb": 1916.0,
+    "coreset_sec": 21.464
+  },
+  {
+    "category": "pcb3",
+    "coreset_ratio": 0.05,
+    "memory_estimate": {
+      "total_raw_vectors": 1107360,
+      "raw_memory_mb": 1622.109,
+      "projected_search_mb": 540.703,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 55368,
+      "coreset_memory_mb": 81.105,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1107360,
+      "bank_vectors": 55368,
+      "embedding_dim": 384,
+      "bank_memory_mb": 81.105,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 2232.47,
+    "gpu_peak_reserved_mb": 3578.0,
+    "coreset_sec": 104.924
+  },
+  {
+    "category": "pcb4",
+    "coreset_ratio": 0.01,
+    "memory_estimate": {
+      "total_raw_vectors": 1474560,
+      "raw_memory_mb": 2160.0,
+      "projected_search_mb": 720.0,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 14746,
+      "coreset_memory_mb": 21.601,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1474560,
+      "bank_vectors": 14746,
+      "embedding_dim": 384,
+      "bank_memory_mb": 21.601,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 1498.83,
+    "gpu_peak_reserved_mb": 2466.0,
+    "coreset_sec": 35.982
+  },
+  {
+    "category": "pcb4",
+    "coreset_ratio": 0.05,
+    "memory_estimate": {
+      "total_raw_vectors": 1474560,
+      "raw_memory_mb": 2160.0,
+      "projected_search_mb": 720.0,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 73728,
+      "coreset_memory_mb": 108.0,
+      "embedding_dim": 384,
+      "projection_dim": 128
+    },
+    "bank_actual": {
+      "raw_vectors": 1474560,
+      "bank_vectors": 73728,
+      "embedding_dim": 384,
+      "bank_memory_mb": 108.0,
+      "projection_used": true,
+      "projection_dim": 128
+    },
+    "gpu_peak_allocated_mb": 2954.77,
+    "gpu_peak_reserved_mb": 4698.0,
+    "coreset_sec": 244.919
+  }
+]

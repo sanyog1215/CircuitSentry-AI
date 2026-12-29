@@ -1,0 +1,78 @@
+[
+  {
+    "run_tag": "256px_coreset1pct",
+    "memory_estimate": {
+      "total_raw_vectors": 637312,
+      "raw_memory_mb": 933.562,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 6373,
+      "coreset_memory_mb": 9.335,
+      "embedding_dim": 384
+    },
+    "bank_actual": {
+      "raw_vectors": 637312,
+      "bank_vectors": 6373,
+      "embedding_dim": 384,
+      "bank_memory_mb": 9.335
+    },
+    "gpu_peak_allocated_mb": 1881.08,
+    "gpu_peak_reserved_mb": 2130.0
+  },
+  {
+    "run_tag": "256px_coreset5pct",
+    "memory_estimate": {
+      "total_raw_vectors": 637312,
+      "raw_memory_mb": 933.562,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 31866,
+      "coreset_memory_mb": 46.679,
+      "embedding_dim": 384
+    },
+    "bank_actual": {
+      "raw_vectors": 637312,
+      "bank_vectors": 31866,
+      "embedding_dim": 384,
+      "bank_memory_mb": 46.679
+    },
+    "gpu_peak_allocated_mb": 1881.08,
+    "gpu_peak_reserved_mb": 1894.0
+  },
+  {
+    "run_tag": "384px_coreset1pct",
+    "memory_estimate": {
+      "total_raw_vectors": 1397184,
+      "raw_memory_mb": 2046.656,
+      "coreset_ratio": 0.01,
+      "coreset_vectors": 13972,
+      "coreset_memory_mb": 20.467,
+      "embedding_dim": 384
+    },
+    "bank_actual": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 13972,
+      "embedding_dim": 384,
+      "bank_memory_mb": 20.467
+    },
+    "gpu_peak_allocated_mb": 4109.29,
+    "gpu_peak_reserved_mb": 4736.0
+  },
+  {
+    "run_tag": "384px_coreset5pct",
+    "memory_estimate": {
+      "total_raw_vectors": 1397184,
+      "raw_memory_mb": 2046.656,
+      "coreset_ratio": 0.05,
+      "coreset_vectors": 69859,
+      "coreset_memory_mb": 102.333,
+      "embedding_dim": 384
+    },
+    "bank_actual": {
+      "raw_vectors": 1397184,
+      "bank_vectors": 69859,
+      "embedding_dim": 384,
+      "bank_memory_mb": 102.333
+    },
+    "gpu_peak_allocated_mb": 4109.29,
+    "gpu_peak_reserved_mb": 4124.0
+  }
+]

@@ -1,0 +1,5 @@
+model_key,n_total,pooled_roc_auc,pooled_auc_ci95_low,pooled_auc_ci95_high,pooled_ap,pooled_p95_recall,pooled_p95_fpr,pooled_p95_f1
+patchcore_1pct,641,0.96839,0.95442,0.97924,0.96743,0.92188,0.09969,0.9119
+patchcore_5pct,641,0.96827,0.9548,0.97888,0.96581,0.90938,0.09657,0.90654
+padim_128d,641,0.9112,0.88712,0.93247,0.89112,0.70625,0.08723,0.78746
+classical_ct_hog_if,641,0.88311,0.85445,0.90848,0.87429,0.54688,0.04984,0.68493

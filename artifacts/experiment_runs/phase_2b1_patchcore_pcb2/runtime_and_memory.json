@@ -1,0 +1,16 @@
+{
+  "experiment_name": "phase_2b1_patchcore_pcb2_pilot",
+  "seed": 42,
+  "category": "pcb2",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "torch_version": "2.16.0+cu132",
+  "cuda_version": "13.2",
+  "final_test_accessed": false,
+  "total_runtime_sec": 1379.47,
+  "peak_python_tracemalloc_mb": 3985.33,
+  "best_run_tag": "384px_coreset1pct",
+  "generated_figures": [
+    "docs/reports/figures/phase_2b1/pcb2_patchcore_overlays.png",
+    "docs/reports/figures/phase_2b1/pcb2_patchcore_vs_classical.png"
+  ]
+}

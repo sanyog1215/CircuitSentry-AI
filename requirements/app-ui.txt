@@ -1,0 +1,6 @@
+# CircuitSentry AI — Phase 4B Interactive Inspection Application Dependencies
+# Requires base vision + PyTorch CUDA environment installed first.
+# Install with:
+#   python -m pip install -r requirements/app-ui.txt
+
+streamlit==1.69.0

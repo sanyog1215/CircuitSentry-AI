@@ -1,0 +1,67 @@
+experiment_name: phase_2a_classical_baseline
+phase: "2A"
+random_seed: 42
+
+splits:
+  split_dir: data/splits/derived/phase_1c
+  train_partition: train_core
+  val_partition: val_normal
+  eval_partition: dev_validation
+  blocked_partitions:
+    - final_test
+    - excluded_near_duplicates
+  categories:
+    - pcb1
+    - pcb2
+    - pcb3
+    - pcb4
+
+preprocessing:
+  aspect_preserving: true
+  pad_to_square: false
+  resolutions_max_side:
+    - 256
+    - 384
+
+feature_configs:
+  config_a_color_texture:
+    include_hog: false
+    hsv_bins: [16, 16, 16]
+    lbp_radius_fine: 1
+    lbp_points_fine: 8
+    lbp_radius_coarse: 2
+    lbp_points_coarse: 16
+    lbp_grid: [2, 2]
+    use_pca: false
+
+  config_b_color_texture_hog:
+    include_hog: true
+    hsv_bins: [16, 16, 16]
+    lbp_radius_fine: 1
+    lbp_points_fine: 8
+    lbp_radius_coarse: 2
+    lbp_points_coarse: 16
+    lbp_grid: [2, 2]
+    hog_orientations: 9
+    hog_pixels_per_cell: [32, 32]
+    hog_cells_per_block: [2, 2]
+    use_pca: true
+    pca_variance_ratio: 0.95
+
+algorithms:
+  isolation_forest:
+    n_estimators: 300
+    max_samples: auto
+    contamination: auto
+  one_class_svm:
+    kernel: rbf
+    nu: 0.05
+    gamma: scale
+
+calibration:
+  source_partition: val_normal
+  quantiles: [0.95, 0.975, 0.99]
+
+outputs:
+  artifacts_dir: artifacts/experiment_runs/phase_2a_classical
+  figures_dir: docs/reports/figures/phase_2a

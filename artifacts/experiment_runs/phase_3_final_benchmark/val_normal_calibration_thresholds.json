@@ -1,0 +1,146 @@
+[
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_1pct",
+    "img_p95": 1.716931,
+    "img_p97.5": 1.794114,
+    "img_p99": 1.901532,
+    "pix_p99": 1.381541,
+    "pix_p99.5": 1.411699
+  },
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_5pct",
+    "img_p95": 1.587589,
+    "img_p97.5": 1.67675,
+    "img_p99": 1.827851,
+    "pix_p99": 1.253544,
+    "pix_p99.5": 1.288686
+  },
+  {
+    "category": "pcb1",
+    "model_key": "padim_128d",
+    "img_p95": 16.798964,
+    "img_p97.5": 17.417501,
+    "img_p99": 21.621686,
+    "pix_p99": 11.463911,
+    "pix_p99.5": 12.536835
+  },
+  {
+    "category": "pcb1",
+    "model_key": "classical_ct_hog_if",
+    "img_p95": -0.065721,
+    "img_p97.5": -0.062782,
+    "img_p99": -0.055482,
+    "pix_p99": null,
+    "pix_p99.5": null
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_1pct",
+    "img_p95": 1.68477,
+    "img_p97.5": 1.733625,
+    "img_p99": 1.780057,
+    "pix_p99": 1.403588,
+    "pix_p99.5": 1.433101
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_5pct",
+    "img_p95": 1.599961,
+    "img_p97.5": 1.642476,
+    "img_p99": 1.697288,
+    "pix_p99": 1.287715,
+    "pix_p99.5": 1.323868
+  },
+  {
+    "category": "pcb2",
+    "model_key": "padim_128d",
+    "img_p95": 15.724192,
+    "img_p97.5": 16.695648,
+    "img_p99": 20.133398,
+    "pix_p99": 11.04138,
+    "pix_p99.5": 11.943744
+  },
+  {
+    "category": "pcb2",
+    "model_key": "classical_ct_hog_if",
+    "img_p95": -0.06778,
+    "img_p97.5": -0.062477,
+    "img_p99": -0.059255,
+    "pix_p99": null,
+    "pix_p99.5": null
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_1pct",
+    "img_p95": 1.708812,
+    "img_p97.5": 1.737317,
+    "img_p99": 1.850766,
+    "pix_p99": 1.406397,
+    "pix_p99.5": 1.442089
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_5pct",
+    "img_p95": 1.603822,
+    "img_p97.5": 1.63814,
+    "img_p99": 1.692675,
+    "pix_p99": 1.284148,
+    "pix_p99.5": 1.330016
+  },
+  {
+    "category": "pcb3",
+    "model_key": "padim_128d",
+    "img_p95": 17.532446,
+    "img_p97.5": 19.47655,
+    "img_p99": 20.991938,
+    "pix_p99": 11.432568,
+    "pix_p99.5": 12.798485
+  },
+  {
+    "category": "pcb3",
+    "model_key": "classical_ct_hog_if",
+    "img_p95": -0.054533,
+    "img_p97.5": -0.037988,
+    "img_p99": -0.020894,
+    "pix_p99": null,
+    "pix_p99.5": null
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_1pct",
+    "img_p95": 1.680559,
+    "img_p97.5": 1.735577,
+    "img_p99": 2.052013,
+    "pix_p99": 1.437859,
+    "pix_p99.5": 1.477005
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_5pct",
+    "img_p95": 1.576631,
+    "img_p97.5": 1.667037,
+    "img_p99": 2.030638,
+    "pix_p99": 1.317933,
+    "pix_p99.5": 1.365519
+  },
+  {
+    "category": "pcb4",
+    "model_key": "padim_128d",
+    "img_p95": 15.454687,
+    "img_p97.5": 17.530723,
+    "img_p99": 19.38758,
+    "pix_p99": 10.963356,
+    "pix_p99.5": 11.69273
+  },
+  {
+    "category": "pcb4",
+    "model_key": "classical_ct_hog_if",
+    "img_p95": -0.058478,
+    "img_p97.5": -0.054345,
+    "img_p99": -0.015456,
+    "pix_p99": null,
+    "pix_p99.5": null
+  }
+]

@@ -1,0 +1,71 @@
+experiment_name: phase_2b2_patchcore_four_category
+phase: "2B2"
+random_seed: 42
+
+splits:
+  split_dir: data/splits/derived/phase_1c
+  train_partition: train_core
+  val_partition: val_normal
+  eval_partition: dev_validation
+  blocked_partitions:
+    - final_test
+    - excluded_near_duplicates
+  categories:
+    - pcb1
+    - pcb2
+    - pcb3
+    - pcb4
+
+backbone:
+  name: resnet18
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  feature_layers: [layer2, layer3]
+  pool_kernel_size: 3
+  embedding_dim: 384
+  dtype: float32
+  batch_size: 16
+
+preprocessing:
+  aspect_preserving: true
+  pad_multiple: 16
+  resolution_max_side: 384
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+patchcore:
+  coreset_ratios: [0.01, 0.05]
+  projection_enabled: true
+  projection_type: sparse_random_projection
+  projection_dim: 128
+  nn_method: exact_pytorch_cdist
+  nn_chunk_size: 4096
+  reweighting_variants: [false, true]
+  reweight_neighbors: 9
+  smooth_after_crop: true
+  localization_sigmas: [0.0, 2.0, 4.0]
+  primary_sigma: 4.0
+
+calibration:
+  source_partition: val_normal
+  image_quantiles: [0.95, 0.975, 0.99]
+  pixel_quantiles: [0.99, 0.995]
+  aupro_fpr_limit: 0.30
+  aupro_num_thresholds: 250
+  bootstrap_replicates: 2000
+
+jl_benchmark:
+  category: pcb1
+  sample_vectors: 10000
+  coreset_ratio: 0.05
+
+backbone_feasibility:
+  category: pcb2
+  resolutions_max_side: [256, 384]
+  coreset_ratio: 0.01
+  candidate_backbone: wide_resnet50_2
+  baseline_backbone: resnet18
+  max_raw_bank_ram_fraction: 0.70
+
+outputs:
+  artifacts_dir: artifacts/experiment_runs/phase_2b2_patchcore_four_category
+  figures_dir: docs/reports/figures/phase_2b2

@@ -1,0 +1,34 @@
+{
+  "execution_timestamp_utc": "2026-12-27T11:37:46.534544+00:00",
+  "phase3_config_sha256": "a9194bf60ad0f84b49b336f6115a557ca4d5833a244501e61c922877b1616433",
+  "verified_reference_sha256": {
+    "configs/experiments/phase_2a_classical.yaml": "83cc15a6f037c1ff5c66eeec796d73e409c147675fb5e898c33bcd4b735f427c",
+    "configs/experiments/phase_2b2_patchcore_four_category.yaml": "bfc74b0ea761a3ab57531e169c35efb3e8e82b4ee878a898e2cafe6fd6bdffe9",
+    "configs/experiments/phase_2c_padim_four_category.yaml": "96d4d32c926ea21ca2f6c2da388ee27fc92186a5260db3c6f039b7bb9d3fbbeb",
+    "data/splits/derived/phase_1c/train_core.csv": "ebd9da8c671812289a7c5fe2945fbc506807f33c6e36e5d626af70c4c406d4d9",
+    "data/splits/derived/phase_1c/val_normal.csv": "e239dc2c8a877be81740aea9cabf73cd234b118c3dd51eaab9ac72a63218bd5b",
+    "data/splits/derived/phase_1c/dev_validation.csv": "851fa68ad90d70dfa1637745b2d9d7ef9043a2bf8ee25223d9d44c2c788cd1fc",
+    "data/splits/derived/phase_1c/final_test.csv": "6265ce88a56dd2745d9039eb6b6fb2ebfa0ddccd96112eee86cfa2d11a96ad2c",
+    "data/splits/derived/phase_1c/excluded_near_duplicates.csv": "f222e1883e7e45805e33310cd997960b0fab8ba021f525ef7629dce4c898cc27",
+    "data/splits/pcb_1cls.csv": "8e5bc230f7108577d57a7c4aa8ab34e6684232a3c5a05eaf3e4739fb6dca6016"
+  },
+  "backbone_weights_file": "resnet18-f37072fd.pth",
+  "backbone_weights_bytes": 46830571,
+  "backbone_weights_sha256": "f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec",
+  "python_version": "3.12.10",
+  "gpu_name": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "cuda_version": "13.2",
+  "package_versions": {
+    "torch": "2.16.0+cu132",
+    "torchvision": "0.29.2+cu132",
+    "numpy": "2.5.5",
+    "scipy": "1.18.1",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.10.0",
+    "opencv-python-headless": "5.1.0.95",
+    "pillow": "13.0.0",
+    "scikit-image": "0.26.0",
+    "pyyaml": "6.0.5"
+  },
+  "random_seed": 42
+}

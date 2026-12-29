@@ -1,0 +1,15 @@
+[server]
+address = "localhost"
+port = 8501
+headless = true
+maxUploadSize = 25
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#1579E6"
+backgroundColor = "#EAF6FF"
+secondaryBackgroundColor = "#DCEEFF"
+textColor = "#0A1F44"

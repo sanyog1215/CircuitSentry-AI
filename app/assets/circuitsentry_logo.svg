@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="CircuitSentry AI Logo">
+  <defs>
+    <linearGradient id="csGlacierGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1579E6" />
+      <stop offset="100%" stop-color="#5BAFF9" />
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="43" height="43" rx="10" fill="#0A1F44" stroke="#5BAFF9" stroke-opacity="0.55" stroke-width="1.5" />
+  <path d="M8 14 H14.5 L18 10.5" fill="none" stroke="#5BAFF9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 14 H33.5 L30 10.5" fill="none" stroke="#1579E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M8 34 H14.5 L18 37.5" fill="none" stroke="#1579E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M40 34 H33.5 L30 37.5" fill="none" stroke="#5BAFF9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+  <circle cx="8" cy="14" r="1.8" fill="#5BAFF9" />
+  <circle cx="40" cy="14" r="1.8" fill="#B9DEFF" />
+  <circle cx="8" cy="34" r="1.8" fill="#B9DEFF" />
+  <circle cx="40" cy="34" r="1.8" fill="#5BAFF9" />
+  <circle cx="24" cy="24" r="9.5" fill="#0D3E7C" stroke="url(#csGlacierGrad)" stroke-width="2" />
+  <circle cx="24" cy="24" r="4.6" fill="none" stroke="#B9DEFF" stroke-width="1.2" stroke-dasharray="3 2" />
+  <circle cx="24" cy="24" r="1.9" fill="#EAF6FF" />
+  <path d="M24 11 V14.5 M24 33.5 V37 M11 24 H14.5 M33.5 24 H37" stroke="#5BAFF9" stroke-width="1.5" stroke-linecap="round" />
+</svg>

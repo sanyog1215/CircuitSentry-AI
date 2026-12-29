@@ -1,0 +1,314 @@
+[
+  {
+    "category": "pcb1",
+    "tag": "patchcore_1pct_median_tp",
+    "filename": "052.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 2.1697,
+    "p95_threshold": 1.71693,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/patchcore_1pct_median_tp"
+  },
+  {
+    "category": "pcb1",
+    "tag": "patchcore_1pct_hardest_anom",
+    "filename": "022.JPG",
+    "defect_labels": "melt",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 1.67989,
+    "p95_threshold": 1.71693,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/patchcore_1pct_hardest_anom"
+  },
+  {
+    "category": "pcb1",
+    "tag": "patchcore_1pct_hardest_norm",
+    "filename": "0694.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 2.1948,
+    "p95_threshold": 1.71693,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/patchcore_1pct_hardest_norm"
+  },
+  {
+    "category": "pcb1",
+    "tag": "padim_128d_median_tp",
+    "filename": "069.JPG",
+    "defect_labels": "melt,scratch",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 20.23474,
+    "p95_threshold": 16.79896,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/padim_128d_median_tp"
+  },
+  {
+    "category": "pcb1",
+    "tag": "padim_128d_hardest_anom",
+    "filename": "058.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 12.55034,
+    "p95_threshold": 16.79896,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/padim_128d_hardest_anom"
+  },
+  {
+    "category": "pcb1",
+    "tag": "padim_128d_hardest_norm",
+    "filename": "0694.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 37.32125,
+    "p95_threshold": 16.79896,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb1/padim_128d_hardest_norm"
+  },
+  {
+    "category": "pcb2",
+    "tag": "patchcore_1pct_median_tp",
+    "filename": "049.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 2.02867,
+    "p95_threshold": 1.68477,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/patchcore_1pct_median_tp"
+  },
+  {
+    "category": "pcb2",
+    "tag": "patchcore_1pct_hardest_anom",
+    "filename": "035.JPG",
+    "defect_labels": "melt",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 1.54679,
+    "p95_threshold": 1.68477,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/patchcore_1pct_hardest_anom"
+  },
+  {
+    "category": "pcb2",
+    "tag": "patchcore_1pct_hardest_norm",
+    "filename": "0024.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 2.46374,
+    "p95_threshold": 1.68477,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/patchcore_1pct_hardest_norm"
+  },
+  {
+    "category": "pcb2",
+    "tag": "padim_128d_median_tp",
+    "filename": "095.JPG",
+    "defect_labels": "scratch",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 17.43076,
+    "p95_threshold": 15.72419,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/padim_128d_median_tp"
+  },
+  {
+    "category": "pcb2",
+    "tag": "padim_128d_hardest_anom",
+    "filename": "051.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 10.59737,
+    "p95_threshold": 15.72419,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/padim_128d_hardest_anom"
+  },
+  {
+    "category": "pcb2",
+    "tag": "padim_128d_hardest_norm",
+    "filename": "0011.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1070,
+      1404
+    ],
+    "score": 31.83096,
+    "p95_threshold": 15.72419,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb2/padim_128d_hardest_norm"
+  },
+  {
+    "category": "pcb3",
+    "tag": "patchcore_1pct_median_tp",
+    "filename": "031.JPG",
+    "defect_labels": "melt",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 2.00698,
+    "p95_threshold": 1.70881,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/patchcore_1pct_median_tp"
+  },
+  {
+    "category": "pcb3",
+    "tag": "patchcore_1pct_hardest_anom",
+    "filename": "091.JPG",
+    "defect_labels": "scratch",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 1.58805,
+    "p95_threshold": 1.70881,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/patchcore_1pct_hardest_anom"
+  },
+  {
+    "category": "pcb3",
+    "tag": "patchcore_1pct_hardest_norm",
+    "filename": "0363.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 1.82452,
+    "p95_threshold": 1.70881,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/patchcore_1pct_hardest_norm"
+  },
+  {
+    "category": "pcb3",
+    "tag": "padim_128d_median_tp",
+    "filename": "027.JPG",
+    "defect_labels": "melt",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 18.27637,
+    "p95_threshold": 17.53245,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/padim_128d_median_tp"
+  },
+  {
+    "category": "pcb3",
+    "tag": "padim_128d_hardest_anom",
+    "filename": "056.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 10.75314,
+    "p95_threshold": 17.53245,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/padim_128d_hardest_anom"
+  },
+  {
+    "category": "pcb3",
+    "tag": "padim_128d_hardest_norm",
+    "filename": "0730.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      960,
+      1562
+    ],
+    "score": 24.91069,
+    "p95_threshold": 17.53245,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb3/padim_128d_hardest_norm"
+  },
+  {
+    "category": "pcb4",
+    "tag": "patchcore_1pct_median_tp",
+    "filename": "077.JPG",
+    "defect_labels": "scratch",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 2.30946,
+    "p95_threshold": 1.68056,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/patchcore_1pct_median_tp"
+  },
+  {
+    "category": "pcb4",
+    "tag": "patchcore_1pct_hardest_anom",
+    "filename": "046.JPG",
+    "defect_labels": "missing",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 1.73875,
+    "p95_threshold": 1.68056,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/patchcore_1pct_hardest_anom"
+  },
+  {
+    "category": "pcb4",
+    "tag": "patchcore_1pct_hardest_norm",
+    "filename": "0026.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 2.13667,
+    "p95_threshold": 1.68056,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/patchcore_1pct_hardest_norm"
+  },
+  {
+    "category": "pcb4",
+    "tag": "padim_128d_median_tp",
+    "filename": "014.JPG",
+    "defect_labels": "damage,dirt",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 21.89005,
+    "p95_threshold": 15.45469,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/padim_128d_median_tp"
+  },
+  {
+    "category": "pcb4",
+    "tag": "padim_128d_hardest_anom",
+    "filename": "058.JPG",
+    "defect_labels": "missing,damage,extra",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 12.97741,
+    "p95_threshold": 15.45469,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/padim_128d_hardest_anom"
+  },
+  {
+    "category": "pcb4",
+    "tag": "padim_128d_hardest_norm",
+    "filename": "0688.JPG",
+    "defect_labels": "normal",
+    "orig_hw": [
+      1104,
+      1358
+    ],
+    "score": 25.84794,
+    "p95_threshold": 15.45469,
+    "export_dir": "artifacts/experiment_runs/phase_3_final_benchmark/visualizations/pcb4/padim_128d_hardest_norm"
+  }
+]

@@ -1,0 +1,44 @@
+experiment_name: phase_2b1_patchcore_pcb2_pilot
+phase: "2B1"
+random_seed: 42
+
+splits:
+  split_dir: data/splits/derived/phase_1c
+  train_partition: train_core
+  val_partition: val_normal
+  eval_partition: dev_validation
+  blocked_partitions:
+    - final_test
+    - excluded_near_duplicates
+  category: pcb2
+
+backbone:
+  name: resnet18
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  feature_layers: [layer2, layer3]
+  pool_kernel_size: 3
+  embedding_dim: 384
+  dtype: float32
+  batch_size: 16
+
+preprocessing:
+  aspect_preserving: true
+  pad_multiple: 16
+  resolutions_max_side: [256, 384]
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+patchcore:
+  coreset_ratios: [0.01, 0.05]
+  nn_method: exact_pytorch_cdist
+  nn_chunk_size: 4096
+  gaussian_sigma: 4.0
+
+calibration:
+  source_partition: val_normal
+  image_quantiles: [0.95, 0.975, 0.99]
+  pixel_quantiles: [0.99, 0.995]
+
+outputs:
+  artifacts_dir: artifacts/experiment_runs/phase_2b1_patchcore_pcb2
+  figures_dir: docs/reports/figures/phase_2b1

@@ -1,0 +1,568 @@
+{
+  "seed": 42,
+  "manifest": "data/manifests/visa_pcb_manifest.csv",
+  "categories_analyzed": [
+    "pcb1",
+    "pcb2",
+    "pcb3",
+    "pcb4"
+  ],
+  "total_images_analyzed": 4416,
+  "skipped_manifest_count": 0,
+  "skipped_runtime_count": 0,
+  "skipped_records": [],
+  "rgb_moments": {
+    "pcb1": {
+      "mean_255": [
+        123.5576,
+        130.7188,
+        132.8872
+      ],
+      "std_255": [
+        46.9225,
+        44.0767,
+        46.0466
+      ],
+      "mean_01": [
+        0.48454,
+        0.512623,
+        0.521126
+      ],
+      "std_01": [
+        0.18401,
+        0.17285,
+        0.180575
+      ]
+    },
+    "pcb2": {
+      "mean_255": [
+        80.6511,
+        91.4222,
+        96.1251
+      ],
+      "std_255": [
+        45.3048,
+        40.455,
+        43.8361
+      ],
+      "mean_01": [
+        0.316279,
+        0.358518,
+        0.376961
+      ],
+      "std_01": [
+        0.177666,
+        0.158647,
+        0.171906
+      ]
+    },
+    "pcb3": {
+      "mean_255": [
+        49.9909,
+        117.5497,
+        73.9973
+      ],
+      "std_255": [
+        42.7484,
+        31.4256,
+        46.1099
+      ],
+      "mean_01": [
+        0.196043,
+        0.460979,
+        0.290185
+      ],
+      "std_01": [
+        0.167641,
+        0.123238,
+        0.180823
+      ]
+    },
+    "pcb4": {
+      "mean_255": [
+        49.0769,
+        53.692,
+        56.5434
+      ],
+      "std_255": [
+        48.7082,
+        47.33,
+        51.3476
+      ],
+      "mean_01": [
+        0.192458,
+        0.210557,
+        0.221739
+      ],
+      "std_01": [
+        0.191013,
+        0.185608,
+        0.201363
+      ]
+    },
+    "combined": {
+      "mean_255": [
+        75.8236,
+        98.3628,
+        89.8935
+      ],
+      "std_255": [
+        55.0938,
+        50.6614,
+        54.9064
+      ],
+      "mean_01": [
+        0.297347,
+        0.385737,
+        0.352524
+      ],
+      "std_01": [
+        0.216054,
+        0.198672,
+        0.215319
+      ]
+    }
+  },
+  "anomaly_overall_stats": {
+    "pcb1": {
+      "fg_area_pct_min": 0.07655,
+      "fg_area_pct_median": 0.19823,
+      "fg_area_pct_mean": 0.93119,
+      "fg_area_pct_max": 12.72586,
+      "fg_pixels_min": 1150,
+      "fg_pixels_median": 2978,
+      "fg_pixels_max": 191178,
+      "multi_class_image_count": 9,
+      "max_classes_in_single_image": 3,
+      "multi_component_image_count": 58,
+      "max_components_in_single_image": 25,
+      "bbox_w_median": 137,
+      "bbox_h_median": 105,
+      "bbox_w_max": 895,
+      "bbox_h_max": 516
+    },
+    "pcb2": {
+      "fg_area_pct_min": 0.05438,
+      "fg_area_pct_median": 0.2656,
+      "fg_area_pct_mean": 0.41305,
+      "fg_area_pct_max": 3.57889,
+      "fg_pixels_min": 817,
+      "fg_pixels_median": 3990,
+      "fg_pixels_max": 53765,
+      "multi_class_image_count": 9,
+      "max_classes_in_single_image": 2,
+      "multi_component_image_count": 70,
+      "max_components_in_single_image": 20,
+      "bbox_w_median": 138,
+      "bbox_h_median": 123,
+      "bbox_w_max": 955,
+      "bbox_h_max": 603
+    },
+    "pcb3": {
+      "fg_area_pct_min": 0.07362,
+      "fg_area_pct_median": 0.23841,
+      "fg_area_pct_mean": 0.50681,
+      "fg_area_pct_max": 3.79528,
+      "fg_pixels_min": 1104,
+      "fg_pixels_median": 3575,
+      "fg_pixels_max": 56911,
+      "multi_class_image_count": 7,
+      "max_classes_in_single_image": 3,
+      "multi_component_image_count": 55,
+      "max_components_in_single_image": 31,
+      "bbox_w_median": 134,
+      "bbox_h_median": 130,
+      "bbox_w_max": 697,
+      "bbox_h_max": 310
+    },
+    "pcb4": {
+      "fg_area_pct_min": 0.08031,
+      "fg_area_pct_median": 0.92981,
+      "fg_area_pct_mean": 1.32285,
+      "fg_area_pct_max": 3.73998,
+      "fg_pixels_min": 1204,
+      "fg_pixels_median": 13940,
+      "fg_pixels_max": 56071,
+      "multi_class_image_count": 56,
+      "max_classes_in_single_image": 3,
+      "multi_component_image_count": 74,
+      "max_components_in_single_image": 63,
+      "bbox_w_median": 324,
+      "bbox_h_median": 253,
+      "bbox_w_max": 781,
+      "bbox_h_max": 478
+    }
+  },
+  "near_duplicate_stats": {
+    "pcb1": {
+      "cross_split_pair_count": 180800,
+      "cross_dhash_min": 0,
+      "cross_dhash_median": 20.0,
+      "cross_dhash_le_5_count": 3249,
+      "cross_phash_min": 0,
+      "cross_phash_median": 22.0,
+      "cross_phash_le_5_count": 14937,
+      "cross_top_ssim": 0.98491,
+      "cross_top_mad": 4.314,
+      "within_top_ssim": 0.98133,
+      "within_top_mad": 3.567
+    },
+    "pcb2": {
+      "cross_split_pair_count": 180200,
+      "cross_dhash_min": 0,
+      "cross_dhash_median": 10.0,
+      "cross_dhash_le_5_count": 12950,
+      "cross_phash_min": 0,
+      "cross_phash_median": 12.0,
+      "cross_phash_le_5_count": 4812,
+      "cross_top_ssim": 0.77265,
+      "cross_top_mad": 6.909,
+      "within_top_ssim": 0.75881,
+      "within_top_mad": 7.882
+    },
+    "pcb3": {
+      "cross_split_pair_count": 181905,
+      "cross_dhash_min": 0,
+      "cross_dhash_median": 9.0,
+      "cross_dhash_le_5_count": 28001,
+      "cross_phash_min": 0,
+      "cross_phash_median": 8.0,
+      "cross_phash_le_5_count": 25447,
+      "cross_top_ssim": 0.88433,
+      "cross_top_mad": 5.729,
+      "within_top_ssim": 0.87185,
+      "within_top_mad": 6.525
+    },
+    "pcb4": {
+      "cross_split_pair_count": 181704,
+      "cross_dhash_min": 2,
+      "cross_dhash_median": 13.0,
+      "cross_dhash_le_5_count": 980,
+      "cross_phash_min": 0,
+      "cross_phash_median": 8.0,
+      "cross_phash_le_5_count": 47368,
+      "cross_top_ssim": 0.81171,
+      "cross_top_mad": 5.956,
+      "within_top_ssim": 0.9798,
+      "within_top_mad": 3.973
+    }
+  },
+  "notable_cases": {
+    "smallest_5": [
+      {
+        "category": "pcb2",
+        "filename": "058.JPG",
+        "official_split": "test",
+        "annotation_label": "melt",
+        "fg_pixels": 817,
+        "fg_area_fraction": 0.0005438400298213382,
+        "fg_bbox_width": 37,
+        "fg_bbox_height": 37,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb3",
+        "filename": "049.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 1104,
+        "fg_area_fraction": 0.000736235595390525,
+        "fg_bbox_width": 42,
+        "fg_bbox_height": 29,
+        "fg_connected_components": 1
+      },
+      {
+        "category": "pcb2",
+        "filename": "053.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 1139,
+        "fg_area_fraction": 0.0007581808983678143,
+        "fg_bbox_width": 382,
+        "fg_bbox_height": 20,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb1",
+        "filename": "065.JPG",
+        "official_split": "test",
+        "annotation_label": "melt",
+        "fg_pixels": 1150,
+        "fg_area_fraction": 0.0007655031019517001,
+        "fg_bbox_width": 79,
+        "fg_bbox_height": 64,
+        "fg_connected_components": 3
+      },
+      {
+        "category": "pcb4",
+        "filename": "072.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 1204,
+        "fg_area_fraction": 0.0008030778425220379,
+        "fg_bbox_width": 29,
+        "fg_bbox_height": 46,
+        "fg_connected_components": 1
+      }
+    ],
+    "largest_5": [
+      {
+        "category": "pcb1",
+        "filename": "043.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 191178,
+        "fg_area_fraction": 0.12725856697819315,
+        "fg_bbox_width": 895,
+        "fg_bbox_height": 357,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb1",
+        "filename": "041.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 155020,
+        "fg_area_fraction": 0.10318981814308917,
+        "fg_bbox_width": 880,
+        "fg_bbox_height": 348,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb1",
+        "filename": "044.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 118645,
+        "fg_area_fraction": 0.07897662220092126,
+        "fg_bbox_width": 844,
+        "fg_bbox_height": 283,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb1",
+        "filename": "045.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 118584,
+        "fg_area_fraction": 0.07893601725377426,
+        "fg_bbox_width": 836,
+        "fg_bbox_height": 282,
+        "fg_connected_components": 2
+      },
+      {
+        "category": "pcb1",
+        "filename": "050.JPG",
+        "official_split": "test",
+        "annotation_label": "missing",
+        "fg_pixels": 95936,
+        "fg_area_fraction": 0.0638602657294246,
+        "fg_bbox_width": 350,
+        "fg_bbox_height": 349,
+        "fg_connected_components": 1
+      }
+    ],
+    "most_fragmented_5": [
+      {
+        "category": "pcb4",
+        "filename": "078.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,dirt",
+        "fg_pixels": 9020,
+        "fg_area_fraction": 0.0060164137371667625,
+        "fg_connected_components": 63
+      },
+      {
+        "category": "pcb4",
+        "filename": "013.JPG",
+        "official_split": "test",
+        "annotation_label": "damage,dirt",
+        "fg_pixels": 15090,
+        "fg_area_fraction": 0.010065153358519562,
+        "fg_connected_components": 35
+      },
+      {
+        "category": "pcb3",
+        "filename": "065.JPG",
+        "official_split": "test",
+        "annotation_label": "melt",
+        "fg_pixels": 5366,
+        "fg_area_fraction": 0.003578478446436193,
+        "fg_connected_components": 31
+      },
+      {
+        "category": "pcb4",
+        "filename": "003.JPG",
+        "official_split": "test",
+        "annotation_label": "burnt,dirt",
+        "fg_pixels": 15000,
+        "fg_area_fraction": 0.010005122622782865,
+        "fg_connected_components": 27
+      },
+      {
+        "category": "pcb1",
+        "filename": "027.JPG",
+        "official_split": "test",
+        "annotation_label": "melt",
+        "fg_pixels": 3761,
+        "fg_area_fraction": 0.0025035279708176903,
+        "fg_connected_components": 25
+      }
+    ],
+    "three_class_images": [
+      {
+        "category": "pcb1",
+        "filename": "053.JPG",
+        "official_split": "test",
+        "annotation_label": "melt,scratch,missing",
+        "defect_ids": "2,3,4",
+        "fg_pixels": 28033,
+        "fg_area_fraction": 0.0186603030060974
+      },
+      {
+        "category": "pcb3",
+        "filename": "046.JPG",
+        "official_split": "test",
+        "annotation_label": "melt,scratch,missing",
+        "defect_ids": "2,3,4",
+        "fg_pixels": 6140,
+        "fg_area_fraction": 0.004094643619291506
+      },
+      {
+        "category": "pcb4",
+        "filename": "000.JPG",
+        "official_split": "test",
+        "annotation_label": "burnt,scratch,dirt",
+        "defect_ids": "1,2,7",
+        "fg_pixels": 41643,
+        "fg_area_fraction": 0.027776221425369788
+      },
+      {
+        "category": "pcb4",
+        "filename": "007.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,damage,extra",
+        "defect_ids": "2,4,5",
+        "fg_pixels": 4272,
+        "fg_area_fraction": 0.00284945892296856
+      },
+      {
+        "category": "pcb4",
+        "filename": "010.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,damage,dirt",
+        "defect_ids": "2,4,7",
+        "fg_pixels": 24121,
+        "fg_area_fraction": 0.0160889041856097
+      },
+      {
+        "category": "pcb4",
+        "filename": "034.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,extra,dirt",
+        "defect_ids": "2,5,7",
+        "fg_pixels": 41408,
+        "fg_area_fraction": 0.027619474504279526
+      },
+      {
+        "category": "pcb4",
+        "filename": "047.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,missing,dirt",
+        "defect_ids": "2,3,7",
+        "fg_pixels": 32030,
+        "fg_area_fraction": 0.02136427184051568
+      },
+      {
+        "category": "pcb4",
+        "filename": "056.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,missing,dirt",
+        "defect_ids": "2,3,7",
+        "fg_pixels": 29107,
+        "fg_area_fraction": 0.019414606945422724
+      },
+      {
+        "category": "pcb4",
+        "filename": "058.JPG",
+        "official_split": "test",
+        "annotation_label": "missing,damage,extra",
+        "defect_ids": "3,4,5",
+        "fg_pixels": 4342,
+        "fg_area_fraction": 0.002896149495208213
+      },
+      {
+        "category": "pcb4",
+        "filename": "086.JPG",
+        "official_split": "test",
+        "annotation_label": "scratch,extra,wrong place",
+        "defect_ids": "2,5,6",
+        "fg_pixels": 7073,
+        "fg_area_fraction": 0.004717748820729547
+      }
+    ],
+    "most_elongated_components_5": [
+      {
+        "category": "pcb4",
+        "filename": "089.JPG",
+        "defect_name": "Wrong Place",
+        "component_area_pixels": 229,
+        "bbox_width": 101,
+        "bbox_height": 7,
+        "bbox_aspect": 14.428571428571429
+      },
+      {
+        "category": "pcb3",
+        "filename": "079.JPG",
+        "defect_name": "Scratch",
+        "component_area_pixels": 94,
+        "bbox_width": 49,
+        "bbox_height": 4,
+        "bbox_aspect": 12.25
+      },
+      {
+        "category": "pcb4",
+        "filename": "086.JPG",
+        "defect_name": "Scratch",
+        "component_area_pixels": 12,
+        "bbox_width": 12,
+        "bbox_height": 1,
+        "bbox_aspect": 12.0
+      },
+      {
+        "category": "pcb4",
+        "filename": "087.JPG",
+        "defect_name": "Dirt",
+        "component_area_pixels": 1326,
+        "bbox_width": 18,
+        "bbox_height": 203,
+        "bbox_aspect": 11.277777777777779
+      },
+      {
+        "category": "pcb2",
+        "filename": "054.JPG",
+        "defect_name": "Missing",
+        "component_area_pixels": 2698,
+        "bbox_width": 16,
+        "bbox_height": 176,
+        "bbox_aspect": 11.0
+      }
+    ]
+  },
+  "generated_figures": [
+    "docs/dataset/figures/phase_1b/pcb_normal_vs_anomaly_overview.png",
+    "docs/dataset/figures/phase_1b/pcb1_defect_examples.png",
+    "docs/dataset/figures/phase_1b/pcb2_defect_examples.png",
+    "docs/dataset/figures/phase_1b/pcb3_defect_examples.png",
+    "docs/dataset/figures/phase_1b/pcb4_defect_examples.png",
+    "docs/dataset/figures/phase_1b/pcb_edge_cases.png",
+    "docs/dataset/figures/phase_1b/pcb_near_duplicate_candidates.png",
+    "docs/dataset/figures/phase_1b/pcb_distributions_summary.png"
+  ],
+  "output_files": [
+    "artifacts/experiment_runs/phase_1b_eda/category_statistics.csv",
+    "artifacts/experiment_runs/phase_1b_eda/defect_mask_statistics.csv",
+    "artifacts/experiment_runs/phase_1b_eda/near_duplicate_candidates.csv",
+    "artifacts/experiment_runs/phase_1b_eda/eda_summary.json"
+  ]
+}

@@ -1,0 +1,110 @@
+# ==============================================================================
+# CircuitSentry AI — .gitignore
+# Protects raw datasets, generated intermediates, heavy model artifacts, and
+# local environment files while preserving source, docs, configs, tests, and
+# lightweight experiment metadata.
+# ==============================================================================
+
+# --- Python Environments & Bytecode ---
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# --- Testing, Coverage & Type Check Caches ---
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints/
+
+# --- IDE & Editor Files ---
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- OS Temporary & Metadata Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.bak
+
+# --- Local Logs ---
+logs/
+*.log
+
+# --- Environment & Secret Files ---
+.env
+.env.*
+!.env.example
+
+# --- Raw, Interim & Processed Datasets ---
+# Keep data/README.md, data/splits/, and lightweight data/manifests/ metadata.
+data/raw/
+data/interim/
+data/processed/
+
+# Extra safeguard against large image, mask, or archive files anywhere under data/
+data/**/*.png
+data/**/*.jpg
+data/**/*.jpeg
+data/**/*.bmp
+data/**/*.tif
+data/**/*.tiff
+data/**/*.webp
+data/**/*.npy
+data/**/*.npz
+data/**/*.h5
+data/**/*.hdf5
+data/**/*.zip
+data/**/*.tar
+data/**/*.tar.gz
+data/**/*.tgz
+
+# --- Model Artifacts, Checkpoints, Memory Banks & Heavy Outputs ---
+artifacts/checkpoints/
+artifacts/memory_banks/
+artifacts/predictions/
+artifacts/heatmaps/
+artifacts/model_release/
+
+# Preserve lightweight metadata (e.g., JSON/YAML/CSV/MD) in artifacts/experiment_runs/
+# while ignoring large binary/image outputs and temporary folders.
+artifacts/experiment_runs/**/*.png
+artifacts/experiment_runs/**/*.jpg
+artifacts/experiment_runs/**/*.jpeg
+artifacts/experiment_runs/**/*.tiff
+artifacts/experiment_runs/**/*.npy
+artifacts/experiment_runs/**/*.npz
+artifacts/experiment_runs/**/*.pt
+artifacts/experiment_runs/**/*.pth
+artifacts/experiment_runs/**/*.onnx
+artifacts/experiment_runs/**/*.pkl
+artifacts/experiment_runs/**/*.joblib
+artifacts/experiment_runs/**/*.faiss
+artifacts/experiment_runs/**/tmp/
+
+# --- Temporary Experiment Outputs ---
+experiments/**/tmp/
+experiments/**/temp/
+experiments/**/outputs/
+experiments/**/*.pt
+experiments/**/*.pth
+experiments/**/*.onnx
+experiments/**/*.npy
+experiments/**/*.npz
+experiments/**/*.png
+experiments/**/*.jpg

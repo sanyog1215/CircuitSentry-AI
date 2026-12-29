@@ -1,0 +1,46 @@
+[
+  {
+    "model_key": "patchcore_1pct",
+    "excluded_filename": "0187.JPG",
+    "score_0187": 1.50414,
+    "val_p95": 1.716931,
+    "pred_at_p95": 0,
+    "pcb1_clean_norm_mean": 1.5904,
+    "pcb1_clean_norm_max": 2.1948,
+    "pcb1_clean_anom_min": 1.67989,
+    "pcb1_clean_anom_mean": 2.30013
+  },
+  {
+    "model_key": "patchcore_5pct",
+    "excluded_filename": "0187.JPG",
+    "score_0187": 1.309342,
+    "val_p95": 1.587589,
+    "pred_at_p95": 0,
+    "pcb1_clean_norm_mean": 1.46511,
+    "pcb1_clean_norm_max": 2.18657,
+    "pcb1_clean_anom_min": 1.52812,
+    "pcb1_clean_anom_mean": 2.20272
+  },
+  {
+    "model_key": "padim_128d",
+    "excluded_filename": "0187.JPG",
+    "score_0187": 14.113121,
+    "val_p95": 16.798964,
+    "pred_at_p95": 0,
+    "pcb1_clean_norm_mean": 12.97433,
+    "pcb1_clean_norm_max": 37.32125,
+    "pcb1_clean_anom_min": 12.55034,
+    "pcb1_clean_anom_mean": 21.15845
+  },
+  {
+    "model_key": "classical_ct_hog_if",
+    "excluded_filename": "0187.JPG",
+    "score_0187": -0.057835,
+    "val_p95": -0.065721,
+    "pred_at_p95": 1,
+    "pcb1_clean_norm_mean": -0.08123,
+    "pcb1_clean_norm_max": -0.03576,
+    "pcb1_clean_anom_min": -0.09833,
+    "pcb1_clean_anom_mean": -0.05904
+  }
+]

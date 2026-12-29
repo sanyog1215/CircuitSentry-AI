@@ -1,0 +1,126 @@
+experiment_name: phase_3_final_benchmark
+phase: "3"
+random_seed: 42
+benchmark_authorization: PHASE_3_REGISTERED_FINAL_BENCHMARK
+
+splits:
+  split_dir: data/splits/derived/phase_1c
+  train_partition: train_core
+  val_partition: val_normal
+  dev_partition: dev_validation
+  final_partition: final_test
+  sensitivity_partition: excluded_near_duplicates
+  categories:
+    - pcb1
+    - pcb2
+    - pcb3
+    - pcb4
+
+frozen_reference_sha256:
+  configs/experiments/phase_2a_classical.yaml: 83cc15a6f037c1ff5c66eeec796d73e409c147675fb5e898c33bcd4b735f427c
+  configs/experiments/phase_2b2_patchcore_four_category.yaml: bfc74b0ea761a3ab57531e169c35efb3e8e82b4ee878a898e2cafe6fd6bdffe9
+  configs/experiments/phase_2c_padim_four_category.yaml: 96d4d32c926ea21ca2f6c2da388ee27fc92186a5260db3c6f039b7bb9d3fbbeb
+  data/splits/derived/phase_1c/train_core.csv: ebd9da8c671812289a7c5fe2945fbc506807f33c6e36e5d626af70c4c406d4d9
+  data/splits/derived/phase_1c/val_normal.csv: e239dc2c8a877be81740aea9cabf73cd234b118c3dd51eaab9ac72a63218bd5b
+  data/splits/derived/phase_1c/dev_validation.csv: 851fa68ad90d70dfa1637745b2d9d7ef9043a2bf8ee25223d9d44c2c788cd1fc
+  data/splits/derived/phase_1c/final_test.csv: 6265ce88a56dd2745d9039eb6b6fb2ebfa0ddccd96112eee86cfa2d11a96ad2c
+  data/splits/derived/phase_1c/excluded_near_duplicates.csv: f222e1883e7e45805e33310cd997960b0fab8ba021f525ef7629dce4c898cc27
+  data/splits/pcb_1cls.csv: 8e5bc230f7108577d57a7c4aa8ab34e6684232a3c5a05eaf3e4739fb6dca6016
+
+deep_backbone:
+  name: resnet18
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  expected_weights_sha256: f37072fd47e89c5e827621c5baffa7500819f7896bbacec160b1a16c560e07ec
+  feature_layers: [layer2, layer3]
+  pool_kernel_size: 3
+  embedding_dim: 384
+  dtype: float32
+  batch_size: 16
+  preprocessing:
+    aspect_preserving: true
+    pad_multiple: 16
+    resolution_max_side: 384
+    imagenet_mean: [0.485, 0.456, 0.406]
+    imagenet_std: [0.229, 0.224, 0.225]
+
+models:
+  patchcore_1pct:
+    family: patchcore
+    role: primary
+    coreset_ratio: 0.01
+    projection_enabled: true
+    projection_type: sparse_random_projection
+    projection_dim: 128
+    nn_method: exact_pytorch_cdist
+    nn_chunk_size: 4096
+    reweighting_enabled: false
+    score_aggregation: raw_max
+    smooth_after_crop: true
+    gaussian_sigma: 4.0
+
+  patchcore_5pct:
+    family: patchcore
+    role: localization_alternative
+    coreset_ratio: 0.05
+    projection_enabled: true
+    projection_type: sparse_random_projection
+    projection_dim: 128
+    nn_method: exact_pytorch_cdist
+    nn_chunk_size: 4096
+    reweighting_enabled: false
+    score_aggregation: raw_max
+    smooth_after_crop: true
+    gaussian_sigma: 4.0
+
+  padim_128d:
+    family: padim
+    role: secondary
+    n_random_dims: 128
+    reg_lambda: 0.001
+    use_float64_covariance: true
+    jitter_schedule: [1.0e-5, 1.0e-4, 1.0e-3, 1.0e-2]
+    pos_chunk_size: 512
+    smooth_after_crop: true
+    gaussian_sigma: 4.0
+    score_aggregation: postcrop_map_max
+
+  classical_ct_hog_if:
+    family: classical
+    role: classical_reference
+    resolution_max_side: 384
+    pad_to_square: false
+    feature_config:
+      name: config_b_color_texture_hog
+      include_hog: true
+      hsv_bins: [16, 16, 16]
+      lbp_radius_fine: 1
+      lbp_points_fine: 8
+      lbp_radius_coarse: 2
+      lbp_points_coarse: 16
+      lbp_grid: [2, 2]
+      hog_orientations: 9
+      hog_pixels_per_cell: [32, 32]
+      hog_cells_per_block: [2, 2]
+      use_pca: true
+      pca_variance_ratio: 0.95
+    algorithm:
+      name: isolation_forest
+      n_estimators: 300
+      max_samples: auto
+      contamination: auto
+
+calibration:
+  source_partition: val_normal
+  image_quantiles: [0.95, 0.975, 0.99]
+  primary_image_quantile: p95
+  pixel_quantiles: [0.99, 0.995]
+  primary_pixel_quantile: p99.5
+
+evaluation:
+  aupro_fpr_limit: 0.30
+  aupro_num_thresholds: 250
+  bootstrap_replicates: 2000
+
+outputs:
+  artifacts_dir: artifacts/experiment_runs/phase_3_final_benchmark
+  figures_dir: docs/reports/figures/phase_3

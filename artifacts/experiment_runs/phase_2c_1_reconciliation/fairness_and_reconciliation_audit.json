@@ -1,0 +1,100 @@
+{
+  "final_test_accessed": false,
+  "all_category_record_parity_verified": true,
+  "parity_by_category": {
+    "pcb1": {
+      "n_train_core": 768,
+      "n_val_normal": 136,
+      "n_dev_normal": 20,
+      "n_dev_anomaly": 20,
+      "exact_filename_and_label_parity": true
+    },
+    "pcb2": {
+      "n_train_core": 766,
+      "n_val_normal": 135,
+      "n_dev_normal": 20,
+      "n_dev_anomaly": 20,
+      "exact_filename_and_label_parity": true
+    },
+    "pcb3": {
+      "n_train_core": 769,
+      "n_val_normal": 136,
+      "n_dev_normal": 20,
+      "n_dev_anomaly": 20,
+      "exact_filename_and_label_parity": true
+    },
+    "pcb4": {
+      "n_train_core": 768,
+      "n_val_normal": 136,
+      "n_dev_normal": 20,
+      "n_dev_anomaly": 20,
+      "exact_filename_and_label_parity": true
+    }
+  },
+  "phase_2c_predeclared_primary_lambda": 0.01,
+  "phase_2c_predeclared_primary_dims": 100,
+  "score_recomputation_checks_lam0.01": [
+    {
+      "category": "pcb1",
+      "dim": 100,
+      "recomputed_auc": 0.9,
+      "reported_auc": 0.9,
+      "match": true
+    },
+    {
+      "category": "pcb1",
+      "dim": 128,
+      "recomputed_auc": 0.9225,
+      "reported_auc": 0.9225,
+      "match": true
+    },
+    {
+      "category": "pcb2",
+      "dim": 100,
+      "recomputed_auc": 0.8375,
+      "reported_auc": 0.8375,
+      "match": true
+    },
+    {
+      "category": "pcb2",
+      "dim": 128,
+      "recomputed_auc": 0.9275,
+      "reported_auc": 0.9275,
+      "match": true
+    },
+    {
+      "category": "pcb3",
+      "dim": 100,
+      "recomputed_auc": 0.9175,
+      "reported_auc": 0.9175,
+      "match": true
+    },
+    {
+      "category": "pcb3",
+      "dim": 128,
+      "recomputed_auc": 0.9125,
+      "reported_auc": 0.9125,
+      "match": true
+    },
+    {
+      "category": "pcb4",
+      "dim": 100,
+      "recomputed_auc": 0.9875,
+      "reported_auc": 0.9875,
+      "match": true
+    },
+    {
+      "category": "pcb4",
+      "dim": 128,
+      "recomputed_auc": 0.9625,
+      "reported_auc": 0.9625,
+      "match": true
+    }
+  ],
+  "all_recomputations_match": true,
+  "classical_fixed_macro_auc_384_cfgB_if": 0.90562,
+  "classical_oracle_macro_auc": 0.93,
+  "classical_suite_tracemalloc_mb": 111.45,
+  "patchcore_suite_tracemalloc_mb": 5594.0,
+  "padim_suite_tracemalloc_mb": 5865.18
+}

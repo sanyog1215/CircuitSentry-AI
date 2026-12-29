@@ -1,0 +1,102 @@
+[
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_1pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb1",
+    "model_key": "patchcore_5pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb1",
+    "model_key": "padim_128d",
+    "dev_auc_diff": 0.0,
+    "val_p95_diff": 4e-06,
+    "passed": true
+  },
+  {
+    "category": "pcb1",
+    "model_key": "classical_ct_hog_if",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_1pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb2",
+    "model_key": "patchcore_5pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb2",
+    "model_key": "padim_128d",
+    "dev_auc_diff": 0.0,
+    "val_p95_diff": 2e-06,
+    "passed": true
+  },
+  {
+    "category": "pcb2",
+    "model_key": "classical_ct_hog_if",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_1pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb3",
+    "model_key": "patchcore_5pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb3",
+    "model_key": "padim_128d",
+    "dev_auc_diff": 0.0,
+    "val_p95_diff": 4e-06,
+    "passed": true
+  },
+  {
+    "category": "pcb3",
+    "model_key": "classical_ct_hog_if",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_1pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb4",
+    "model_key": "patchcore_5pct",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  },
+  {
+    "category": "pcb4",
+    "model_key": "padim_128d",
+    "dev_auc_diff": 0.0,
+    "val_p95_diff": 3e-06,
+    "passed": true
+  },
+  {
+    "category": "pcb4",
+    "model_key": "classical_ct_hog_if",
+    "max_abs_dev_score_diff": 0.0,
+    "passed": true
+  }
+]

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "circuitsentry-ai"
+version = "0.1.0"
+description = "AI-powered Industrial PCB Visual Inspection and Defect Localization System"
+readme = "README.md"
+requires-python = ">=3.12"
+# Dependencies will be verified and pinned in a dedicated environment setup phase.
+dependencies = []
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["circuitsentry*"]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = ["-ra", "--strict-markers"]
+markers = [
+    "unit: fast isolated unit tests",
+    "integration: multi-component integration tests",
+]

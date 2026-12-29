@@ -1,0 +1,62 @@
+experiment_name: phase_2c_padim_four_category
+phase: "2C"
+random_seed: 42
+
+splits:
+  split_dir: data/splits/derived/phase_1c
+  train_partition: train_core
+  val_partition: val_normal
+  eval_partition: dev_validation
+  blocked_partitions:
+    - final_test
+    - excluded_near_duplicates
+  categories:
+    - pcb1
+    - pcb2
+    - pcb3
+    - pcb4
+
+backbone:
+  name: resnet18
+  weights: ResNet18_Weights.IMAGENET1K_V1
+  feature_layers: [layer2, layer3]
+  pool_kernel_size: 3
+  full_embedding_dim: 384
+  dtype: float32
+  batch_size: 16
+
+preprocessing:
+  aspect_preserving: true
+  pad_multiple: 16
+  resolution_max_side: 384
+  imagenet_mean: [0.485, 0.456, 0.406]
+  imagenet_std: [0.229, 0.224, 0.225]
+
+padim:
+  random_dims_variants: [100, 128]
+  primary_random_dims: 100
+  reg_lambdas: [0.001, 0.01, 0.1]
+  primary_reg_lambda: 0.01
+  jitter_schedule: [1.0e-5, 1.0e-4, 1.0e-3, 1.0e-2]
+  use_float64_covariance: true
+  pos_chunk_size: 512
+  smooth_after_crop: true
+  localization_sigmas: [0.0, 2.0, 4.0]
+  primary_sigma: 4.0
+
+calibration:
+  source_partition: val_normal
+  image_quantiles: [0.95, 0.975, 0.99, 0.995]
+  pixel_quantiles: [0.99, 0.995]
+  aupro_fpr_limit: 0.30
+  aupro_num_thresholds: 250
+  bootstrap_replicates: 2000
+
+comparison_inputs:
+  classical_summary_csv: artifacts/experiment_runs/phase_2a_classical/results_summary.csv
+  patchcore_summary_csv: artifacts/experiment_runs/phase_2b2_patchcore_four_category/per_category_metrics.csv
+  patchcore_runtime_json: artifacts/experiment_runs/phase_2b2_patchcore_four_category/runtime_and_memory_four_category.json
+
+outputs:
+  artifacts_dir: artifacts/experiment_runs/phase_2c_padim_four_category
+  figures_dir: docs/reports/figures/phase_2c

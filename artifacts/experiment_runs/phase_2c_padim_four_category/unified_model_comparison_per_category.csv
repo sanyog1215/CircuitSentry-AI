@@ -1,0 +1,21 @@
+model_family,model_variant,category,image_roc_auc,image_average_precision,p95_recall,p95_fpr,p95_f1,pixel_auroc,pixel_average_precision,aupro_0.30,fit_sec,dev_per_image_ms,gpu_peak_allocated_mb,model_state_mb
+Classical Best (Phase 2A),config_a_color_texture isolation_forest (256px),pcb1,0.965,0.97194,0.65,0.0,0.78788,,,,1.641,27.67,0.0,
+PatchCore 1% (ResNet18 384px),JL-128 coreset 1% raw_max,pcb1,0.96,0.9612,0.85,0.05,0.89474,0.99805,0.8789,0.95124,32.632,22.55,1414.96,20.52
+PatchCore 5% (ResNet18 384px),JL-128 coreset 5% raw_max,pcb1,0.9625,0.96574,0.85,0.05,0.89474,0.99816,0.87927,0.95497,384.986,41.77,2809.49,102.601
+PaDiM 100-D (ResNet18 384px),"d=100, lambda=0.01, sigma=4",pcb1,0.9,0.88976,0.45,0.05,0.6,0.99509,0.68158,0.90734,0.936,15.73,1172.51,140.552
+PaDiM 128-D (ResNet18 384px),"d=128, lambda=0.01, sigma=4",pcb1,0.9225,0.89688,0.45,0.1,0.58065,0.99598,0.73233,0.90958,1.091,15.98,1585.05,229.781
+Classical Best (Phase 2A),config_b_color_texture_hog isolation_forest (256px),pcb2,0.945,0.95633,0.8,0.1,0.84211,,,,2.825,31.23,0.0,
+PatchCore 1% (ResNet18 384px),JL-128 coreset 1% raw_max,pcb2,0.9725,0.98083,0.95,0.05,0.95,0.96996,0.086,0.86204,32.668,21.23,1405.93,20.467
+PatchCore 5% (ResNet18 384px),JL-128 coreset 5% raw_max,pcb2,0.975,0.98333,0.95,0.05,0.95,0.97635,0.08355,0.87979,161.784,40.4,2801.44,102.333
+PaDiM 100-D (ResNet18 384px),"d=100, lambda=0.01, sigma=4",pcb2,0.8375,0.84441,0.35,0.05,0.5,0.97735,0.07244,0.84233,0.903,15.71,1172.51,140.552
+PaDiM 128-D (ResNet18 384px),"d=128, lambda=0.01, sigma=4",pcb2,0.9275,0.94087,0.65,0.0,0.78788,0.9772,0.04278,0.82295,0.935,17.16,1585.05,229.781
+Classical Best (Phase 2A),config_b_color_texture_hog isolation_forest (384px),pcb3,0.91,0.92606,0.35,0.0,0.51852,,,,2.418,42.2,0.0,
+PatchCore 1% (ResNet18 384px),JL-128 coreset 1% raw_max,pcb3,0.9825,0.98031,0.85,0.05,0.89474,0.9945,0.36818,0.94603,21.464,19.1,1178.35,16.222
+PatchCore 5% (ResNet18 384px),JL-128 coreset 5% raw_max,pcb3,0.9725,0.97519,0.8,0.05,0.86486,0.99523,0.36323,0.95698,104.924,34.1,2232.47,81.105
+PaDiM 100-D (ResNet18 384px),"d=100, lambda=0.01, sigma=4",pcb3,0.9175,0.93221,0.5,0.0,0.66667,0.98874,0.28127,0.91138,0.694,16.93,1143.39,110.962
+PaDiM 128-D (ResNet18 384px),"d=128, lambda=0.01, sigma=4",pcb3,0.9125,0.92993,0.5,0.0,0.66667,0.99051,0.25376,0.92113,0.94,17.14,1538.18,181.406
+Classical Best (Phase 2A),config_b_color_texture_hog isolation_forest (256px),pcb4,0.9,0.85829,0.35,0.05,0.5,,,,2.073,31.36,0.0,
+PatchCore 1% (ResNet18 384px),JL-128 coreset 1% raw_max,pcb4,1.0,1.0,1.0,0.15,0.93023,0.97803,0.41453,0.83488,35.982,21.52,1498.83,21.601
+PatchCore 5% (ResNet18 384px),JL-128 coreset 5% raw_max,pcb4,1.0,1.0,1.0,0.15,0.93023,0.98196,0.42076,0.84145,244.919,42.2,2954.77,108.0
+PaDiM 100-D (ResNet18 384px),"d=100, lambda=0.01, sigma=4",pcb4,0.9875,0.98755,1.0,0.1,0.95238,0.97443,0.22882,0.7574,0.986,16.61,1179.06,147.949
+PaDiM 128-D (ResNet18 384px),"d=128, lambda=0.01, sigma=4",pcb4,0.9625,0.94023,1.0,0.1,0.95238,0.97653,0.25724,0.81337,1.016,17.98,1597.15,241.875
