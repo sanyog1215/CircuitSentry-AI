@@ -12,6 +12,10 @@
 *.txt text eol=lf
 *.sh text eol=lf
 
+# Preserve original byte-level SHA-256 provenance for official VisA source split CSVs
+/data/splits/source/1cls.csv -text
+/data/splits/pcb_1cls.csv -text
+
 # Windows scripts
 *.ps1 text eol=crlf
 *.bat text eol=crlf

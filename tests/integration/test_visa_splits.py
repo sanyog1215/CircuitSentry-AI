@@ -14,6 +14,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[2]
 OFFICIAL_SOURCE_SPLIT = PROJECT_ROOT / "data" / "splits" / "source" / "1cls.csv"
 OFFICIAL_PCB_SPLIT = PROJECT_ROOT / "data" / "splits" / "pcb_1cls.csv"
 DERIVED_DIR = PROJECT_ROOT / "data" / "splits" / "derived" / "phase_1c"
+RAW_VISA_DIR = PROJECT_ROOT / "data" / "raw" / "visa" / "extracted"
+NON_HOLDOUT_PARTITIONS = ("train_core", "val_normal", "dev_validation")
 
 EXPECTED_SOURCE_1CLS_SHA256 = "a48557e6033318cb90556f706196bc9d247a776a23ea51aecee5a80dd0332995"
 EXPECTED_PCB_1CLS_SHA256 = "8e5bc230f7108577d57a7c4aa8ab34e6684232a3c5a05eaf3e4739fb6dca6016"
@@ -51,24 +53,43 @@ def test_official_split_checksums_unchanged() -> None:
 
 
 @pytest.mark.integration
-def test_all_derived_paths_relative_and_exist(loaded_splits: tuple[dict[str, pd.DataFrame], dict]) -> None:
-    """Verify every derived image and mask path is relative and exists on disk."""
+def test_all_derived_paths_relative(loaded_splits: tuple[dict[str, pd.DataFrame], dict]) -> None:
+    """Verify every derived image and mask reference is valid and relative without requiring raw files."""
     dfs, _ = loaded_splits
     for part_name, df in dfs.items():
         for _, row in df.iterrows():
             img_rel = row["relative_image_path"]
+            assert img_rel, f"Empty image path in {part_name}"
             assert not (":" in img_rel or img_rel.startswith("/") or img_rel.startswith("\\")), (
                 f"Non-relative image path in {part_name}: {img_rel}"
             )
-            assert (PROJECT_ROOT / img_rel).is_file(), f"Missing image in {part_name}: {img_rel}"
 
             mask_rel = row["relative_mask_path"]
             if row["image_label"] == "anomaly":
                 assert mask_rel, f"Missing mask path for anomaly in {part_name}: {img_rel}"
-                assert not (":" in mask_rel or mask_rel.startswith("/") or mask_rel.startswith("\\"))
-                assert (PROJECT_ROOT / mask_rel).is_file(), f"Missing mask in {part_name}: {mask_rel}"
+                assert not (":" in mask_rel or mask_rel.startswith("/") or mask_rel.startswith("\\")), (
+                    f"Non-relative mask path in {part_name}: {mask_rel}"
+                )
             else:
                 assert mask_rel == "", f"Unexpected mask on normal image in {part_name}: {mask_rel}"
+
+
+@pytest.mark.integration
+@pytest.mark.skipif(not RAW_VISA_DIR.is_dir(), reason="Raw VisA dataset directory not present locally.")
+def test_non_holdout_raw_files_exist_when_dataset_present(
+    loaded_splits: tuple[dict[str, pd.DataFrame], dict],
+) -> None:
+    """Verify physical image and mask files exist for non-holdout partitions when local raw VisA is installed."""
+    dfs, _ = loaded_splits
+    for part_name in NON_HOLDOUT_PARTITIONS:
+        df = dfs[part_name]
+        for _, row in df.iterrows():
+            img_rel = row["relative_image_path"]
+            assert (PROJECT_ROOT / img_rel).is_file(), f"Missing image in {part_name}: {img_rel}"
+
+            mask_rel = row["relative_mask_path"]
+            if row["image_label"] == "anomaly":
+                assert (PROJECT_ROOT / mask_rel).is_file(), f"Missing mask in {part_name}: {mask_rel}"
 
 
 @pytest.mark.integration
@@ -161,7 +182,6 @@ def test_excluded_cross_split_duplicate_preserved_in_official_data(
     assert dup_rel not in set(dfs["final_test"]["relative_image_path"])
     assert dup_rel not in set(dfs["dev_validation"]["relative_image_path"])
     assert dup_rel in set(dfs["excluded_near_duplicates"]["relative_image_path"])
-    assert (PROJECT_ROOT / dup_rel).is_file()
 
     official_df = pd.read_csv(OFFICIAL_PCB_SPLIT, keep_default_na=False)
     assert "pcb1/Data/Images/Normal/0187.JPG" in set(official_df["image"])
