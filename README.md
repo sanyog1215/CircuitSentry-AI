@@ -20,6 +20,17 @@ CircuitSentry AI addresses both challenges through:
 
 ---
 
+## Product Demo
+
+[![CircuitSentry AI Demo](docs/media/circuitsentry_ai_demo_poster.png)](docs/media/circuitsentry_ai_demo.mp4)
+
+- **Format & Duration:** `90` seconds (`1920×1080`, `30 FPS`, H.264 MP4) with burned-in captions and optional [SRT subtitles](docs/media/circuitsentry_ai_demo.srt).
+- **Walkthrough Summary:** Recorded live from the Glacier Blue Streamlit application (`circuitsentry_v1`), showing the Overview dashboard, explicit `pcb1` selection, normal `val_normal` inspection (`NO_ALERT_ABOVE_THRESHOLD`, `1.4984` vs `1.7169`), anomalous `dev_validation` inspection (`REVIEW`, `2.7266`, Inferno localization heatmap), pre-inference screenshot rejection (`UNSUPPORTED_CONTENT`), Model Intelligence architecture, and historical Phase 3 holdout benchmarks.
+- **VisA Attribution:** Sample PCB imagery is from the VisA dataset (Zou et al., 2022, [arXiv:2207.14315](https://arxiv.org/abs/2207.14315)), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (separate from the repository's MIT code license; see [docs/dataset/VISA_DATASET_CARD.md](docs/dataset/VISA_DATASET_CARD.md)).
+- **Human-in-the-Loop Notice:** Research prototype only — not a certified manufacturing QC system; heatmaps are localization aids and `NO_ALERT_ABOVE_THRESHOLD` never certifies defect-free status.
+
+---
+
 ## Application Preview (Glacier Blue UI)
 
 | Overview Dashboard | Modern Drag-and-Drop Inspect Zone |

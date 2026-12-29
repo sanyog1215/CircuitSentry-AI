@@ -1,0 +1,35 @@
+1
+00:00:00,000 --> 00:00:06,000
+CircuitSentry AI — Industrial PCB Anomaly Inspection
+
+2
+00:00:06,000 --> 00:00:16,000
+Human-in-the-loop industrial PCB visual inspection.
+
+3
+00:00:16,000 --> 00:00:29,000
+Normal sample — NO_ALERT_ABOVE_THRESHOLD (PCB1 val_normal, Score: 1.4984, Threshold: 1.7169)
+
+4
+00:00:29,000 --> 00:00:47,000
+Anomaly detected — REVIEW (PCB1 dev_validation, Score: 2.7266 >= 1.7169, Inferno localization heatmap)
+
+5
+00:00:47,000 --> 00:00:59,000
+Independent CPU-only input validation: UNSUPPORTED_CONTENT — inference blocked (no anomaly score).
+
+6
+00:00:59,000 --> 00:01:06,000
+Frozen ImageNet ResNet18 backbone — Layer2 + Layer3, 384-dimensional patch embeddings.
+
+7
+00:01:06,000 --> 00:01:13,000
+PatchCore 1% coreset — Category-specific memory banks and exact nearest-neighbor matching.
+
+8
+00:01:13,000 --> 00:01:22,000
+Historical Phase 3 locked 641-image holdout evaluation: Image AUROC 0.96706, Pixel AUROC 0.98997, AUPRO@0.30 0.91875. Not live guarantees.
+
+9
+00:01:22,000 --> 00:01:30,000
+Research prototype | Sample imagery: VisA dataset — Zou et al. (2022), CC BY 4.0. Not a certified QC system.

@@ -51,3 +51,11 @@ Central navigation hub for governance, dataset licensing, architecture specifica
 - [pcb_review_localization.png](assets/pcb_review_localization.png) — `REVIEW` decision and Inferno spatial localization on an anomalous `pcb1` board
 - [pcb_within_threshold.png](assets/pcb_within_threshold.png) — `NO_ALERT_ABOVE_THRESHOLD` decision on a nominal `pcb1` board
 - [model_intelligence.png](assets/model_intelligence.png) — Model Intelligence 7-stage PatchCore architecture view
+
+---
+
+## Product Demonstration Media (`docs/media/`)
+
+- [circuitsentry_ai_demo.mp4](media/circuitsentry_ai_demo.mp4) — 90-second (`1080p`, `30 FPS`, H.264) live walkthrough of the Glacier Blue Streamlit application
+- [circuitsentry_ai_demo_poster.png](media/circuitsentry_ai_demo_poster.png) — `1920×1080` showcase poster thumbnail for the README demo link
+- [circuitsentry_ai_demo.srt](media/circuitsentry_ai_demo.srt) — SubRip caption file synchronized to the 90-second demonstration
