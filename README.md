@@ -1,5 +1,7 @@
 # CircuitSentry AI
 
+[![CI](https://github.com/sanyog1215/CircuitSentry-AI/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/sanyog1215/CircuitSentry-AI/actions/workflows/tests.yml)
+
 **Industrial PCB Visual Inspection, Pre-Inference Domain Validation & PatchCore Defect Localization**
 
 CircuitSentry AI is an offline, human-in-the-loop industrial Printed Circuit Board (PCB) visual inspection and pixel-level defect localization system built on **frozen PatchCore (`1%` coreset)** with **ResNet18 (`IMAGENET1K_V1`)** multi-scale patch embeddings, an independent **CPU-only PCB input-suitability validator**, and an interactive **Glacier Blue Streamlit application**.
